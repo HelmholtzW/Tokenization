@@ -28,7 +28,7 @@ pip install -r requirements.txt
 ### 4. Implement the Solution
 Complete the methods in `bpe_tokenizer.py` (see "Your Task" below).
 
-### 5. Test Locally
+### 5. Test Your Implementation
 ```bash
 # Run all tests
 pytest -v
@@ -37,24 +37,7 @@ pytest -v
 pytest tests/test_bpe.py::TestGetWordFrequencies -v
 ```
 
-### 6. Push Your Solution
-```bash
-git add bpe_tokenizer.py
-git commit -m "Implement BPE tokenizer"
-git push origin main
-```
-
-### 7. Create a Pull Request
-- Go to your fork on GitHub
-- Click "Contribute" → "Open Pull Request"
-- Create the PR against `HelmholtzW/Tokenization`
-- **GitHub Actions will automatically run the tests**
-- You'll see ✅ or ❌ for each test category
-
-### 8. Check Your Results
-- Go to the "Actions" tab in your PR
-- Click on the workflow run to see detailed test output
-- Fix any failing tests, push again, and the tests will re-run automatically
+Keep iterating until all tests pass.
 
 ---
 
